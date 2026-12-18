@@ -57,7 +57,7 @@ Glimpse is an innovative research tracking and knowledge sharing platform design
 학년별 주제, 과목별 분류, 등급별로 정리되며  하나하나 채워갈수록 나만의 과학 도감이 완성됩니다
 내가 수집한 과학 카드들은 주간 랭킹에 자동 반영돼요. 누가 더 많이, 더 희귀한 개념을 모았는지 확인할 수 있어요
 
-### 🥇🏆 2026 Ralphthon Physical AI Hackerthon - [OpenAI CODEX X REALWRLD TRACK Team SAMSON]()
+### 🥇🏆 2026 Ralphthon Physical AI Hackerthon - [OpenAI CODEX X REALWRLD TRACK Team SAMSON](https://ralphthon.org/physical/t/3cf8f6d6aedb)
 We solved Dexbench(Challenging VLA Benchmark) with Codex, And imporved the efficiency of VLA pipeline. Our contribution is below.
 1. We finetuned the grapping method of humanoid in Manual.
 2. We suggested the Sensing \& Mapping Algorithm with Chatgpt api.

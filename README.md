@@ -52,7 +52,7 @@ Glimpse is an innovative research tracking and knowledge sharing platform design
 
 #### 😴 pivoting to agent linkedin system [reveal](https://github.com/minhjih/reveal_bot)
 
-### 🥇🏆 2026 Ralphthon Physical AI Hackerthon - [OpenAI CODEX X REALWRLD TRACK Team SAMSON](https://ralphthon.org/physical/t/3cf8f6d6aedb)
+### 🥇🏆 2026 Ralphthon Physical AI Hackerthon - [OpenAI CODEX X REALWRLD TRACK Team SAMSON](https://ralphthon.org/physical/t/3cf8f6d6aedb) , [GITHUB](https://github.com/minhjih/ralphthon-RLWRLD-DexBench)
 We solved Dexbench(Challenging VLA Benchmark) with Codex, And imporved the efficiency of VLA pipeline. Our contribution is below.
 1. We finetuned the grapping method of humanoid in Manual.
 2. We suggested the Sensing \& Mapping Algorithm with Chatgpt api.
